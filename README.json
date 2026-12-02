@@ -858,7 +858,7 @@
             "id": 1024737926,
             "language": "Python",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-30T11:30:33Z",
+            "last_commit": "2026-12-01T09:43:15Z",
             "open_issues": 3,
             "owner": "fchavelli",
             "repo": "tsseg",
@@ -1382,7 +1382,7 @@
             "open_issues": 9,
             "owner": "perslev",
             "repo": "U-Time",
-            "stars": 322,
+            "stars": 324,
             "topics": [
               "deep-learning",
               "fully-convolutional-networks",
@@ -1511,7 +1511,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T18:58:36.800Z",
+    "last_updated": "2026-12-02T02:02:16.481Z",
     "original_repository_info": {
       "archived": false,
       "description": "This repository contains a reading list of papers on Time Series Segmentation. This repository is still being continuously improved.",
@@ -1523,7 +1523,7 @@
       "open_issues": 0,
       "owner": "lzz19980125",
       "repo": "awesome-time-series-segmentation-papers",
-      "stars": 549,
+      "stars": 550,
       "topics": [
         "anomaly-detection",
         "awesome",
